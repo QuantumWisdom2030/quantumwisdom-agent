@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+openai>=1.0.0
+langgraph>=0.2.0
+httpx
+pydantic>=2.0.0
+beautifulsoup4
+jinja2
+sqlite-utils
+python-dotenv
+tavily-python
